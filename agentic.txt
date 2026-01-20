@@ -1,0 +1,97 @@
+TASK 1: Product Recommendation Agent (API-Based)
+Objective
+Build an Agentic AI system that understands user requirements, calls a product API, and recommends the best product with reasoning.
+Scenario
+User input example:
+“I want a smartphone under ₹15,000 with a good camera.”
+Agent Responsibilities
+Understand user intent (budget, product type, preference)
+Call Product API
+Filter products based on constraints
+Select the best option
+Generate a natural-language explanation
+API to Use
+Product API:
+https://dummyjson.com/products
+LLM API (Gemini / OpenAI / equivalent)
+Suggested Tech Stack
+Backend: Node.js or Python (FastAPI)
+HTTP Client: Axios / Requests
+AI: Gemini API
+Expected Output
+Copy code
+Json
+{
+  "product": "Samsung Galaxy A14",
+  "price": 13999,
+  "reason": "It offers the best camera quality and battery life within your budget."
+}
+Evaluation Criteria
+Correct API filtering
+Logical agent decision-making
+Clear AI-generated explanation
+
+
+TASK 2: Career Guidance Agent (Multi-API Reasoning)
+Objective
+Create an AI agent that analyzes a student profile and suggests a suitable career path using multiple APIs.
+Scenario
+Student input:
+Copy code
+Json
+{
+  "education": "B.Sc IT",
+  "skills": ["Python", "SQL"],
+  "interest": "Artificial Intelligence"
+}
+Agent Responsibilities
+Analyze skills and interests
+Match them with job roles
+Recommend relevant courses
+Explain the career choice
+APIs
+Job/User API (mock):
+https://dummyjson.com/users
+Course API (static JSON or mock)
+LLM API for reasoning
+Agent Flow
+
+Input → Skill Analysis → Job Matching → Course Mapping → AI Response
+Expected Output
+Copy code
+Json
+{
+  "careerPath": "Data Analyst",
+  "recommendedCourses": ["Python for Data Science", "Advanced SQL"],
+  "reason": "Your skills and interest in AI align well with data analysis roles."
+}
+Extra Challenge
+Add a confidence score (0–100)
+Handle missing or incomplete inputs gracefully
+
+
+TASK 3: Customer Support Agent (API + Context Memory)
+Objective
+Develop an AI agent that handles customer support queries by combining intent detection, API calls, and conversational responses.
+Scenario
+User asks:
+“Where is my order #1021?”
+Agent Responsibilities
+Detect customer intent
+Call Order API
+Retrieve order status
+Generate a polite, human-like response
+Remember last interaction (short-term memory)
+APIs
+Orders API (mock):
+https://dummyjson.com/carts
+LLM API (Gemini / equivalent)
+Expected Output
+Copy code
+Json
+{
+  "orderId": 1021,
+  "status": "Shipped",
+  "message": "Your order has been shipped and will be delivered within 2 days."
+}
+
